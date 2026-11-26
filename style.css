@@ -1,122 +1,13 @@
-body {
-	background-color: #1a1a1a;
-	color: #e0e0e0;
-	min-height: 100vh;
-}
-
-.container {
-	max-width: 480px;
-	padding: 20px 16px;
-	text-align: center;
-}
-
-#clock {
-	font-size: 5rem;
-	font-family: monospace;
-	letter-spacing: 4px;
-	margin: 0 0 12px 0;
-	color: #f0f0f0;
-}
-
-@media (max-width: 480px) {
-	#clock {
-		font-size: 3.5rem;
-	}
-}
-
 #note {
 	margin: 5px;
-	font-family: monospace;
-	font-size: 0.95rem;
-	line-height: 1.6;
-	text-align: left;
 }
-
-#summary {
-	font-weight: bold;
-	font-size: 1.1rem;
-}
-
-#xx {
-	font-family: monospace;
-	font-size: 0.9rem;
-	color: #aaa;
-	line-height: 1.7;
-	text-align: left;
-}
-
 #orbutton {
-	background-color: #c0392b;
-	color: white;
-	border: none;
+	background-color: red;
 }
-
-#secbutton {
-	float: right;
-	font-size: 0.75rem;
-	padding: 3px 8px;
-	background: #333;
-	color: #ccc;
-	border: 1px solid #555;
-}
-
-button {
-	padding: 6px 14px;
-	margin: 3px 2px;
-	font-size: 1rem;
-	cursor: pointer;
-	background: #2e2e2e;
-	color: #e0e0e0;
-	border: 1px solid #555;
-}
-
-#text {
-	font-size: 1rem;
-	padding: 6px 10px;
-	width: 100%;
-	max-width: 300px;
-	margin: 4px 0;
-	background: #2a2a2a;
-	color: #e0e0e0;
-	border: 1px solid #555;
-	box-sizing: border-box;
-}
-
 .dex {
 	width: 55px;
 	margin: 2px;
-	background: #2a2a2a;
-	color: #e0e0e0;
-	border: 1px solid #555;
-	padding: 4px;
 }
-
 div {
 	margin: 10px auto;
-}
-
-#orhelp {
-	font-size: 0.85rem;
-	color: #888;
-}
-
-#orref {
-	font-family: monospace;
-	font-size: 0.85rem;
-	color: #aaa;
-	line-height: 2;
-	text-align: left;
-}
-
-.orrefitem {
-	cursor: pointer;
-	padding: 2px 5px;
-	border: 1px solid #444;
-	margin: 2px;
-	display: inline-block;
-}
-
-.orrefitem:hover {
-	background: #333;
-	color: #fff;
 }

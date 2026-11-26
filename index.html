@@ -1,7 +1,7 @@
 <html>
 	<head>
 		<meta charset="UTF-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<title>Timer</title>
 		<link
 			rel="stylesheet"
@@ -15,18 +15,16 @@
 		<!-- <meta name="viewport" content= "width=device-width, initial-scale=1.0">  -->
 	</head>
 
-	<body onload="showTime(); hideElements(); document.getElementById('orref').style.display='none';">
-		<div class="container d-flex flex-column align-items-center">
+	<body onload="showTime(); hideElements();">
+		<div class="container">
 			<button id="secbutton" onclick="toggleSeconds()">Hide Seconds</button>
 			<div class="text"></div>
 			<h1 class="text" id="clock"></h1>
 
-			<div style="display:flex; gap:6px; justify-content:center;">
-				<button onclick="displayTimeAndComment()">Enter</button>
-				<button onclick="resetEverything()">Clear</button>
-				<button id="orbutton" onclick="overrideTime()">Edit</button>
-			</div>
-			<form id="textfield" autocomplete="off">
+			<button onclick="displayTimeAndComment()">Enter</button>
+			<button onclick="resetEverything()">Clear</button>
+			<button id="orbutton" onclick="overrideTime()">Override</button>
+			<form id="textfield" autocomplete="off"></form>
 				<input type="text" id="text" value="" />
 			</form>
 			<div class="text" id="summary">Summary:</div>
@@ -35,14 +33,13 @@
 			<div class="text" id="xxx"></div>
 
 			<div id="editinfo"></div>
-			<div id="orref"></div>
 			<div class="text" id="orhelp">Index , Value</div>
 			<div style="display: flex;">
 				<form id="orindex">
 					<input class="dex" type="number" id="ordex" value="" />
 				</form>
 				<form id="orhours">
-					<input class="dex" type="number" id="orhrs" step="any" value="" />
+					<input class="dex" type="number" id="orhrs" value="" />
 				</form>
 			</div>
 		</div>
